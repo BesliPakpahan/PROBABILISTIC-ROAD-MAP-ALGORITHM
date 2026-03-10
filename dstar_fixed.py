@@ -216,9 +216,17 @@ def main():
         ox.append(40)
         oy.append(60 - i)
     
+    # Obstacle tambahan
+    for i in range(0, 21):
+        ox.append(i)
+        oy.append(30)
+    for i in range(-10, 11):
+        ox.append(i)
+        oy.append(10)
+    
     m.set_obstacle([(i, j) for i, j in zip(ox, oy)])
     
-    start = [10, 10]
+    start = [25, 5]
     goal = [50, 50]
     
     if show_animation:

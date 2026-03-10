@@ -143,8 +143,8 @@ class AStar:
 
 def main():
     # Start and goal position
-    sx = 10.0
-    sy = 10.0
+    sx = -5.0
+    sy = -5.0
     gx = 50.0
     gy = 50.0
     
@@ -172,6 +172,14 @@ def main():
     for i in range(0, 40):
         ox.append(40)
         oy.append(60 - i)
+    
+    # Obstacle tambahan
+    for i in range(0, 21):
+        ox.append(i)
+        oy.append(30.0)
+    for i in range(-10, 11):
+        ox.append(i)
+        oy.append(10.0)
     
     if show_animation:
         plt.figure(figsize=(10, 8))
